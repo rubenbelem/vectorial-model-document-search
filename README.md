@@ -2,6 +2,8 @@
 
 A simple Python implementation of a TF-IDF (Term Frequency-Inverse Document Frequency) vectorial search model for document similarity and retrieval.
 
+This was implemented back in 2017 when I was studying Information Retrieval in college. The goal with this simple implementation and a document _corpus_ with very short vocabulary ("A", "B", "C") is to get a intuition on how vectorial model with TF-IDF works, by experimenting with queries like "A", "B", "A B", "A B C", "ZZ" (outside of vocabulary).
+
 ## Overview
 
 This project implements a classic information retrieval system that:
